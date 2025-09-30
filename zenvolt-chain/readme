@@ -1,0 +1,32 @@
+//Ds-MacBook-Pro:zenvolt-chain mdabdurrazzak$ # (If you want to redeploy fresh later, use: npx tronbox migrate --network nile --reset)
+MDs-MacBook-Pro:zenvolt-chain mdabdurrazzak$ npx tronbox migrate --network nile
+# (If you want to redeploy fresh later, use: npx tronbox migrate --network nile --reset)
+[dotenv@17.2.2] injecting env (3) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.2] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+(node:45744) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Using network 'nile'.
+
+Running migration: 1_initial_migration.js
+  Deploying Migrations...
+  Migrations:
+    (base58) TYP5df12bkjXNv61sePwVYpPA4qoPf8vdw
+    (hex) 41f5d69956c44b7f37ae793fb635fb78ad138c6e29
+Saving artifacts...
+Running migration: 2_deploy_all.js
+  Deploying ZVoltRewards...
+  ZVoltRewards:
+    (base58) TVDqgUifQJ3c732uvcYAP5nPbPNZ9BPbej
+    (hex) 41d32ed4fd193a899dc432a89a05d85a4bd0700441
+  Deploying CarbonBadge...
+  CarbonBadge:
+    (base58) TEyEWsQ5isjYugnZm3J1iswqrNYfNnSVkh
+    (hex) 4136d9e489965c73ee0624afa1b5706c661c8c33c6
+  Deploying PRERegistry...
+  PRERegistry:
+    (base58) TF37uKGNKJVnPxhyu3Unpj88XWnBcKe6e8
+    (hex) 413796094c10dfb5115858222fb8ba262dd84c2ca5
+ZVoltRewards: 41d32ed4fd193a899dc432a89a05d85a4bd0700441
+CarbonBadge : 4136d9e489965c73ee0624afa1b5706c661c8c33c6
+PRERegistry : 413796094c10dfb5115858222fb8ba262dd84c2ca5
+Saving artifacts...
