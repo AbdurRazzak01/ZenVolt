@@ -1,0 +1,32 @@
+[
+    {
+      "type": "function",
+      "stateMutability": "view",
+      "name": "totalAttestations",
+      "inputs": [],
+      "outputs": [{ "type": "uint256" }]
+    },
+    {
+      "type": "function",
+      "stateMutability": "view",
+      "name": "attestationHashByIndex",
+      "inputs": [{ "name": "index", "type": "uint256" }],
+      "outputs": [{ "type": "bytes32" }]
+    },
+    {
+      "type": "function",
+      "stateMutability": "view",
+      "name": "getAttestation",
+      "inputs": [{ "name": "dataHash", "type": "bytes32" }],
+      "outputs": [
+        { "name": "dataHash", "type": "bytes32" },
+        { "name": "uri", "type": "string" },
+        { "name": "savedKg", "type": "uint256" },
+        { "name": "orgId", "type": "bytes32" },
+        { "name": "vehicleId", "type": "bytes32" },
+        { "name": "modelVersion", "type": "string" },
+        { "name": "timestamp", "type": "uint256" }
+      ]
+    }
+  ]
+  
